@@ -6,3 +6,5 @@ What should I do about it?
 
 - foo
 - bar 
+
+## Changes
